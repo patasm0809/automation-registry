@@ -1,5 +1,5 @@
 {
-  "last_checked_at": "2026-12-05T01:43:11+09:00",
+  "last_checked_at": "2026-12-05T01:48:14+09:00",
   "checker_version": "1.0.0",
   "services": {
     "com.patasm.mumuki-sales-bot": {
@@ -17,7 +17,7 @@
     },
     "com.patasm.registry-monitor": {
       "status": "running",
-      "pid": 87580,
+      "pid": 87980,
       "exit_code": 0,
       "process_found": true
     }
